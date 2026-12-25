@@ -1,0 +1,10 @@
+{
+  "name": "xep-ca",
+  "version": "1.0.0",
+  "description": "Xếp lịch làm tuần cho quán nhỏ: dán lịch rảnh từ nhóm chat, bấm một nút, chỗ nào thiếu thì nói rõ vì sao.",
+  "license": "MIT",
+  "author": "HieuDev9999",
+  "private": true,
+  "scripts": { "test": "node --test", "build": "node build.mjs" },
+  "devDependencies": { "jsdom": "^31.3.0" }
+}
