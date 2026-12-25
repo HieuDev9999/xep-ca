@@ -4,6 +4,12 @@ Công cụ xếp lịch làm hằng tuần cho quán cà phê, cửa hàng nhỏ
 
 Dán lịch rảnh từ nhóm chat, bấm một nút là có lịch cả tuần. Chỗ nào không xếp được người, công cụ nói rõ vì sao.
 
+![Lịch tuần mẫu của một quán](docs/man-hinh.jpg)
+
+Trên điện thoại:
+
+<img src="docs/dien-thoai.jpg" width="300" alt="Trên điện thoại">
+
 ## Làm được gì
 
 - **Đọc tin nhắn trong nhóm.** Hiểu "T2 sáng", "bận thứ 3", "rảnh t2-t6 chiều", "off cuối tuần", "từ 17h", viết tắt, không dấu, có kèm giờ gửi. Từng dòng hiện ra đã được hiểu thế nào. Dòng chưa rõ bị đánh dấu để bạn xem lại.
